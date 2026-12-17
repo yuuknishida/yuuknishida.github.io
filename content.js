@@ -25,7 +25,7 @@ const SITE = {
   ],
 
   // RESUME
-  resume: "files/Yuuki_Nishida_CV_Portfolio.pdf",
+  resume: "files/Yuuki_Nishida_CV_portfolio.pdf",
 
   // PROJECTS  (copy a whole { ... }, block to add another project)
   // Put screenshots in images/projects using the file names in "images".
