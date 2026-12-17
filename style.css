@@ -32,7 +32,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #00274c18}
 .about{display:grid;grid-template-columns:300px 1fr;gap:40px;margin-top:32px;align-items:start}
 .about p+p{margin-top:16px}
 .ph{display:grid;place-items:center;text-align:center;padding:20px;background:#eef1f6;border:2px dashed #b8c2d1;border-radius:16px;color:var(--muted);font-size:.9rem;min-height:190px;overflow-wrap:anywhere}
-.photo{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px;border:5px solid var(--maize)}
+.photo{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid var(--maize)}
 .ph.photo{border:2px dashed #b8c2d1}
 .project{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
 .shots{display:grid;gap:12px;align-content:start}
