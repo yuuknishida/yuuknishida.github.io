@@ -13,7 +13,7 @@ const SITE = {
 
   // HOME
   intro: "I'm a software engineer with a robotics background. I build embedded systems, full-stack web applications and machine learning projects.",
-  lookingFor: "I'm looking for software engineering and embedded software opportunities where I can apply my experience in firmware, real-time systems and full-stack development.",
+  lookingFor: "I'm looking for a team where I can build real products, learn from people who've been doing this longer than I have and take on problems that push me. Embedded software and software engineering roles are where I feel I'd fit best, but I'm always open to a good conversation.",
   interests: ["Embedded Systems", "Real-Time Systems", "Robotics", "Full-Stack Development", "Machine Learning"],
 
   // ABOUT  (put your photo in the images folder as profile.png)
